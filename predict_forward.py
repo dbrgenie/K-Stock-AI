@@ -86,10 +86,14 @@ def calculate_features(group):
     return group
 
 
+stock_codes = df["종목코드"].copy()
+
 df = df.groupby(
     "종목코드",
     group_keys=False
 ).apply(calculate_features)
+
+df["종목코드"] = stock_codes.loc[df.index].to_numpy()
 
 features = [
     "수익률_1일",
