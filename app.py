@@ -18,7 +18,9 @@ st.subheader("코스피 · 코스닥 AI 주가 방향 분석")
 
 engine = create_engine("sqlite:///stock_data.db")
 
-file_path = "forward_prediction_20261221.csv"
+import glob
+files = sorted(glob.glob("forward_prediction_*.csv"))
+file_path = files[-1] if files else None
 if not os.path.exists(file_path):
     st.error("prediction_results.csv 파일을 찾을 수 없습니다.")
     st.stop()

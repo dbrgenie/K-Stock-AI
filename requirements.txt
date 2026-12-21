@@ -3,3 +3,7 @@ streamlit
 pandas
 plotly
 SQLAlchemy
+finance-datareader
+numpy
+joblib
+scikit-learn

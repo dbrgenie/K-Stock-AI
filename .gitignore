@@ -4,7 +4,6 @@ __pycache__/
 *.pyc
 
 stock_data_backup_20261221.db
-models/
 
 *_backup.csv
 backtest*.csv
