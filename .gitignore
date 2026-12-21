@@ -17,3 +17,5 @@ backtest*.csv
 '2026-12-21
 0
 50
+models_backup/
+train_model_backup.py
