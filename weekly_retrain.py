@@ -102,7 +102,6 @@ print("\n[2/5] 기술적 지표 계산 중...")
 
 def calculate_features(group):
     group = group.copy()
-    group["종목코드"] = group.name
 
     close = group["Close"]
     volume = group["Volume"]
@@ -154,7 +153,7 @@ def calculate_features(group):
 
 
 df = df.groupby(
-    "종목코드",
+    df["종목코드"].rename("_group"),
     group_keys=False
 ).apply(calculate_features)
 
